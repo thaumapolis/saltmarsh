@@ -1,7 +1,7 @@
 # Saltmarsh
 <!-- Front page image: docs/desktop.png -->
 
-**[▶ Play it live](https://raw.githack.com/thaumapolis/saltmarsh/main/index.html)** · [![check](https://github.com/thaumapolis/saltmarsh/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/thaumapolis/saltmarsh/actions/workflows/check.yml)
+**[▶ Play it live](https://thaumapolis.github.io/saltmarsh/)** · [![check](https://github.com/thaumapolis/saltmarsh/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/thaumapolis/saltmarsh/actions/workflows/check.yml)
 
 Run a tidal grazing marsh. The moon decides when water is available; you decide when it comes in and when it goes out. Get the timing wrong and everything on the flats dies.
 
